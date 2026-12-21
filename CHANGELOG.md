@@ -12,6 +12,12 @@ Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
   constatables sans acte d'enquête (CPP R. 15-33-29-3, 5°, auquel renvoie CSI
   R. 511-1). Fichiers : `reglementation-appliquee.md` §5.3,
   `references-verifiees.md` §9.
+- **Fermeture préfectorale** (relecture de la pull request) : la condition de
+  CSI L. 333-4, prévention de troubles graves à l'ordre public liés aux
+  conditions d'exploitation, manquait ; la fermeture n'est pas automatique.
+  Cas 30 complété d'un attendu, puis rejoué.
+- **CSI R. 511-1** : `SKILL.md` et `README.md` disaient encore qu'il ne vise
+  que des arrêtés.
 - **CSI L. 512-5** : l'ancien identifiant cité désigne une version close, il
   ne « renvoie » pas vers la version courante (registre §8 et
   `rh-specificites-pm.md`).

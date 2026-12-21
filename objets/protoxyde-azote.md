@@ -33,7 +33,9 @@ immédiat possible, délits récents (20/08/2026) et **changement de régime au
 - **Maire** : police générale (prévention, arrêté ciblé), coordination
   (CLSPD ou CISPD), information du préfet sur un commerce.
 - **Préfet** (préfet de police à Paris) : fermeture administrative d'un
-  établissement au titre de CSI L. 333-4. **Ce n'est pas un pouvoir du maire.**
+  établissement au titre de CSI L. 333-4. **Faculté, jamais automatique**, aux
+  seules fins de prévenir des troubles graves à l'ordre public liés aux
+  conditions d'exploitation. **Ce n'est pas un pouvoir du maire.**
   Débit de boissons : voie distincte de CSP L. 3332-15 → `commerce.md`.
 - **Autorité judiciaire** : suites pénales.
 - **Santé et prévention** (CJC, CSAPA, ARS, Éducation nationale) : évaluation et
@@ -97,8 +99,13 @@ immédiat possible, délits récents (20/08/2026) et **changement de régime au
    âge apparent de l'acheteur, témoins. En ligne : adresse de la page et capture
    datée, sans rediffusion.
 2. Compte rendu à l'OPJ (art. 21-2). **Pas d'achat-test improvisé.**
-3. Le maire transmet les faits utiles au préfet (CSI L. 333-4) : mise en
-   demeure puis fermeture, sauf urgence.
+3. Le maire transmet au préfet (CSI L. 333-4) les faits établissant **les deux
+   conditions** : vente en violation de CSP L. 3611-3, **et** risque de troubles
+   graves à l'ordre public pouvant résulter d'un mésusage rendu possible par les
+   conditions d'exploitation (horaires, ventes à des mineurs, rassemblements
+   aux abords, signalements). Le préfet **peut** alors fermer, après mise en
+   demeure sauf urgence. Une vente irrégulière ne suffit pas : sans ces faits,
+   ne pas annoncer de fermeture.
 4. Débit de boissons : voir aussi `commerce.md` (police spéciale distincte).
 
 ### 3.4 Bonbonnes et cartouches abandonnées

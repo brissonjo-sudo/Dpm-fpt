@@ -32,9 +32,9 @@ description: >-
 > fermeture de dette technique**, sur les trois points relevés par des
 > répondants pendant la campagne `r4` sans être appliqués à chaud : **grand
 > excès de vitesse** (C. route L. 413-1, délit dès 50 km/h — bascule vers
-> l'OPJ, pas de PV) ; **habilitation de constatation restreinte** (CSI
-> R. 511-1 ne vise que les arrêtés du maire ou du préfet ; la mention sur le
-> dépôt sauvage est remplacée en 1.1.0) ; **transfert EPCI distingué** (L. 5211-9-2 : I.A de plein droit vs
+> l'OPJ, pas de PV) ; **habilitation de constatation restreinte** (remplacée
+> en 1.1.0 : CSI R. 511-1 couvre les contraventions listées par CPP
+> R. 15-33-29-3, dont le dépôt sauvage, et les arrêtés du maire ou du préfet) ; **transfert EPCI distingué** (L. 5211-9-2 : I.A de plein droit vs
 > I.B facultatif par arrêté préfectoral, question ouverte sur l'habilitation
 > pour un arrêté du président). Les trois sont vérifiés à la source le
 > 2026-09-17 (`references-verifiees.md` §9) et portés dans

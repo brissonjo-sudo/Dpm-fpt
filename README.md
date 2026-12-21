@@ -93,10 +93,11 @@ choix du titre et délai : `dpo-ct`) ; alertes datées frais de fourrière, conc
 - **Grand excès de vitesse** (C. route L. 413-1, `LEGIARTI000051877176`) :
   50 km/h ou plus au-dessus de la vitesse maximale est un **délit dès la
   première infraction** — pas de PV, compte rendu immédiat à l'OPJ.
-- **Habilitation de constatation restreinte** : CSI R. 511-1 ne vise que les
-  arrêtés du **maire ou du préfet** (CP R. 610-5) ; CP R. 633-6 (dépôt
-  sauvage, réécrit le 05/06/2026) n'y figure pas *(qualification du dépôt
-  sauvage corrigée en 1.1.0)*.
+- **Habilitation de constatation** *(1.0.5, remplacé en 1.1.0)* : CSI R. 511-1
+  vise les contraventions listées par CPP R. 15-33-29-3, dont le **dépôt
+  sauvage** (CP R. 634-2, R. 635-8, R. 644-2), et, pour les arrêtés, ceux du
+  **maire ou du préfet** (CP R. 610-5). CP R. 633-6 vise la **collecte non
+  conforme** et ne figure pas dans la liste.
 - **Transfert EPCI distingué** : CGCT L. 5211-9-2 sépare le transfert de
   plein droit (I.A) du transfert facultatif par arrêté préfectoral (I.B) ;
   question ouverte signalée sur l'habilitation de la PM à constater un

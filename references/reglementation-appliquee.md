@@ -423,8 +423,11 @@ faits** : deux régimes se succèdent.
   (`LEGIARTI000052851626`, II 3°) ouvre à la PM la procédure d'amende
   forfaitaire du nouveau code de procédure pénale. L'amende forfaitaire ne s'applique pas aux
   mineurs (CPP art. 495-17).
-- **Fermeture d'un établissement** (**CSI L. 333-4**) : **préfet** (préfet de
-  police à Paris), 1 mois au plus, après mise en demeure d'au moins 48 heures
+- **Fermeture d'un établissement** (**CSI L. 333-4**) : faculté du **préfet**
+  (préfet de police à Paris), **aux fins de prévenir les troubles graves à
+  l'ordre public** pouvant résulter d'un mésusage du protoxyde d'azote rendu
+  possible par les conditions d'exploitation ; une vente irrégulière ne la
+  justifie pas à elle seule. 1 mois au plus, après mise en demeure d'au moins 48 heures
   restée sans effet, sauf urgence ou circonstances exceptionnelles ; 6 mois en
   cas de réitération, prolongeables de 6 mois par le ministre de l'intérieur.
 

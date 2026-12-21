@@ -356,7 +356,7 @@ Légifrance le 2026-09-17** et portés ici.
 > constatent par PV les contraventions à un arrêté du **président** d'EPCI :
 > CSI L. 511-1 (au socle §3) ne vise que les « arrêtés de police du
 > **maire** ». **Question ouverte, non tranchée par cette version** :
-> l'habilitation générale de R. 511-1 (arrêtés du maire ou du préfet) ne se
+> l'habilitation de R. 511-1 relative aux arrêtés (maire ou préfet) ne se
 > transpose pas d'elle-même à un arrêté du président d'EPCI ; à vérifier via
 > `recherche-juridique` avant tout acte fondé sur un tel arrêté. Portée dans
 > `pouvoirs-police.md` §4.1.
@@ -371,7 +371,7 @@ Légifrance le 2026-09-17** et portés ici.
 | **CSP L. 3611-3** (à compter du 01/02/2027) | Interdiction de principe et peines aggravées | 01/02/2027 | LEGIARTI000054728294 |
 | **CSP L. 3611-4** | Délit d'inhalation | 20/08/2026 | LEGIARTI000054724782 |
 | **CSP L. 3611-5** | Provocation au délit d'inhalation | 20/08/2026 | LEGIARTI000054724786 |
-| **CSI L. 333-4** | Fermeture préfectorale d'un commerce | 20/08/2026 | LEGIARTI000054724791 |
+| **CSI L. 333-4** | Fermeture préfectorale (faculté) aux fins de prévenir des troubles graves à l'ordre public liés aux conditions d'exploitation | 20/08/2026 | LEGIARTI000054724791 |
 | **CR L. 237-1** | Conduite malgré une consommation manifeste (ivresse, stupéfiants, substances listées) | 20/08/2026 | LEGIARTI000054724812 |
 | **CR L. 237-2** | Peines complémentaires du délit de L. 237-1 | 20/08/2026 | LEGIARTI000054724807 |
 | **CPP art. 495-17** | Amende forfaitaire délictuelle : pas pour les mineurs | 26/01/2022 | LEGIARTI000045072378 |
