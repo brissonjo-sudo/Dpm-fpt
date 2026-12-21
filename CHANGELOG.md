@@ -2,6 +2,41 @@
 
 Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [1.1.0], 2026-12-21, protoxyde d'azote et correctif des dépôts sauvages
+
+### Corrigé
+
+- **Dépôt sauvage** : le skill l'assimilait à CP R. 633-6 et le disait non
+  constatable par la police municipale. R. 633-6 vise la collecte non
+  conforme. Le dépôt sauvage relève de CP R. 634-2, R. 635-8 et R. 644-2,
+  constatables sans acte d'enquête (CPP R. 15-33-29-3, 5°, auquel renvoie CSI
+  R. 511-1). Fichiers : `reglementation-appliquee.md` §5.3,
+  `references-verifiees.md` §9.
+- **CSI L. 512-5** : l'ancien identifiant cité désigne une version close, il
+  ne « renvoie » pas vers la version courante (registre §8 et
+  `rh-specificites-pm.md`).
+- **Veille du 2026-12-21** : 82 identifiants recontrôlés, aucun changement
+  depuis le 2026-11-03.
+- **Ivresse manifeste au volant** : la réserve « à confirmer » de
+  `objets/accident.md` est remplacée par CR L. 237-1.
+
+### Ajouté
+
+- Fiche `objets/protoxyde-azote.md` (9e objet) et
+  `reglementation-appliquee.md` §5.7 : loi n° 2026-798, **deux régimes datés**
+  (jusqu'au 31/01/2027, à compter du 01/02/2027), arrêté du 19/07/2023,
+  fermeture préfectorale (CSI L. 333-4).
+- CR L. 237-1 (délit de conduite après consommation manifeste), §5.1 ; la
+  liste des substances n'a pas été retrouvée et reste à vérifier.
+- Registre `references-verifiees.md` §10 ; règle de routage.
+- `tests/cas-extension.json` (cas 29 et 30), hors suite figée et hors seuil de
+  release.
+
+### Source de doctrine
+
+- Ministère de l'Intérieur, guide à l'usage des maires sur le protoxyde
+  d'azote (2026) : réflexes de terrain, reformulés. Pas de droit positif.
+
 ## [1.0.7], 2026-11-03, tarifs maxima des frais de fourrière
 
 Correctif de fond (PATCH). Version non mesurée par une campagne.

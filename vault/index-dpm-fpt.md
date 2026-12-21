@@ -1,6 +1,6 @@
 ---
 tags: [skill/dpm-fpt, index]
-version: 1.0.7
+version: 1.1.0
 ---
 
 # Index — skill dpm-fpt
@@ -55,6 +55,7 @@ version: 1.0.7
 | Fourrière (mise en fourrière de véhicule) | `../objets/fourriere.md` |
 | Vidéoprotection — cas d'usage opérationnel | `../objets/videoprotection.md` |
 | Police des chiens dangereux | `../objets/police-chiens.md` |
+| Protoxyde d'azote (consommation, vente, bonbonnes, conducteur) | `../objets/protoxyde-azote.md` |
 
 ### Couche 4 — Générateurs interactifs d'écrits
 

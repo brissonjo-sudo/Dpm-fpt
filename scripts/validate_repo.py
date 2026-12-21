@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "1.0.7"
+VERSION = "1.1.0"
 RUNTIME_DIRS = ("references", "objets")
 
 # Noms des dépôts voisins de l'écosystème FPT. Un chemin de fichier
@@ -139,6 +139,31 @@ def validate_versions(validation: Validation) -> None:
             marker in read_text(path),
             f"{path.relative_to(ROOT)} : version {VERSION} absente",
         )
+
+
+def validate_extension_cases(validation: Validation) -> None:
+    """Valide les cas d'extension, hors de la suite figée."""
+    path = ROOT / "tests" / "cas-extension.json"
+    cases = json.loads(read_text(path))
+    core = {
+        case["id"].split("-", 1)[0]
+        for case in json.loads(read_text(ROOT / "tests" / "cas-de-test.json"))
+    }
+    numbers: list[str] = []
+    for index, case in enumerate(cases, start=1):
+        valid = (
+            isinstance(case, dict)
+            and set(case) == {"id", "branche", "prompt", "attendus"}
+            and len(case["attendus"]) >= 4
+        )
+        validation.require(valid, f"cas-extension.json : schéma invalide (cas {index})")
+        if not valid:
+            continue
+        numbers.append(case["id"].split("-", 1)[0])
+    validation.require(
+        len(numbers) == len(set(numbers)) and not set(numbers) & core,
+        "cas-extension.json : numéros dupliqués ou repris de la suite figée",
+    )
 
 
 def validate_cases(validation: Validation) -> None:
@@ -329,6 +354,7 @@ def main() -> int:
     validation = Validation()
     validate_frontmatter(validation)
     validate_versions(validation)
+    validate_extension_cases(validation)
     validate_cases(validation)
     validate_runtime_content(validation)
     validate_corrective_invariants(validation)

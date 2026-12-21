@@ -18,8 +18,9 @@ tags: [skill/dpm-fpt, maillage]
   [[#objet-agent|agent]], [[#objet-commerce|commerce]],
   [[#objet-fourriere|fourrière]], [[#objet-manifestation|manifestation]],
   [[#objet-occupation-domaine-public|occupation domaine public]],
-  [[#objet-police-chiens|police-chiens]], [[#objet-videoprotection|vidéoprotection]]
-  (8/8 — seul `objets/_gabarit-objet.md` n'est pas concerné, c'est un
+  [[#objet-police-chiens|police-chiens]], [[#objet-videoprotection|vidéoprotection]],
+  [[#objet-protoxyde-azote|protoxyde d'azote]]
+  (9/9 — seul `objets/_gabarit-objet.md` n'est pas concerné, c'est un
   méta-document). Articulation avec l'écrit : `references/ecrits-professionnels.md`
   §2 (le test du garde-fou précède toujours le choix de l'écrit).
 - **Frontière `drh-fpt`** (`SKILL.md` §5.4) — bascule du **constat** (gardé
@@ -82,6 +83,12 @@ tags: [skill/dpm-fpt, maillage]
 - Posture : controle-legalite
 - Générateurs : pv-contravention, rapport-information, rapport-mise-a-disposition, arrete-modele, note-maire-modele
 
+### <a id="objet-protoxyde-azote"></a>`objets/protoxyde-azote.md` — Protoxyde d'azote (usage détourné)
+
+- Branches : reglementation-appliquee, penal-procedure, pouvoirs-police, continuum-partenariats
+- Posture : controle-legalite (arrêté local = acte faisant grief)
+- Générateurs : pv-contravention, rapport-information, rapport-mise-a-disposition, arrete-modele, note-maire-modele
+
 ## Générateurs → branche pilote → posture de contrôle
 
 Les 5 générateurs de la couche 4 (`references/templates/*.md`) sont **tous** pilotés par la
@@ -113,7 +120,7 @@ en amont de la production, pas de base légale propre).
 
 ## Couverture du maillage
 
-8 objets sur 8 mobilisent au moins une branche métier, au moins un
+9 objets sur 9 mobilisent au moins une branche métier, au moins un
 générateur et au moins une posture explicite (`occupation-domaine-public`
 appelle `controle-legalite` pour ses arrêtés faisant grief). Tous les 5
 générateurs convergent vers la même branche pilote (`ecrits-professionnels.md`)

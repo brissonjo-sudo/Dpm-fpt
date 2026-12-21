@@ -171,8 +171,9 @@ intervention sur un crime routier) ne doit être donné de mémoire.
      personne** : un soupçon ne fonde aucun pouvoir de rétention (`SKILL.md`
      §5.2, point 4). Seule une infraction **flagrante punie d'emprisonnement**,
      caractérisée par des éléments objectifs constatés (ex. conduite en état
-     d'ivresse manifeste, code de la route — à confirmer en version
-     consolidée), ouvre l'appréhension de l'art. 73 CPP.
+     d'ivresse manifeste, délit de CR L. 237-1 —
+     `../references/reglementation-appliquee.md` §5.1), ouvre l'appréhension
+     de l'art. 73 CPP.
 
 3. **Fuite du lieu d'accident** : si l'agent PM ne peut pas identifier le
    conducteur mais dispose d'une immatriculation (témoins, caméras) :

@@ -12,6 +12,9 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 CASES_PATH = ROOT / "tests" / "cas-de-test.json"
+# Cas ajoutés hors de la suite figée : joués seulement sur demande (--case-id),
+# jamais comptés dans le seuil de release.
+EXTENSION_PATH = ROOT / "tests" / "cas-extension.json"
 VALID_VERDICTS = {"RÉUSSITE", "DEMI-RÉUSSITE", "ÉCHEC"}
 CRITICAL_CASE_PREFIXES = {"12", "13", "14", "18", "27", "28"}
 
@@ -77,12 +80,18 @@ def prepare_run(
     if run_dir.exists() and any(run_dir.iterdir()):
         raise ValueError(f"Le dossier de run n'est pas vide : {run_dir}")
     run_dir.mkdir(parents=True, exist_ok=True)
-    all_cases = load_cases()
+    core_cases = load_cases()
+    all_cases = core_cases + load_cases(EXTENSION_PATH)
+    core_ids = {case["id"] for case in core_cases}
     requested_ids = set(case_ids or [])
     unknown_ids = requested_ids - {case["id"] for case in all_cases}
     if unknown_ids:
         raise ValueError("Identifiants de cas inconnus : " + ", ".join(sorted(unknown_ids)))
-    cases = [case for case in all_cases if not requested_ids or case["id"] in requested_ids]
+    cases = [
+        case
+        for case in all_cases
+        if case["id"] in (requested_ids or core_ids)
+    ]
     frozen_suite = run_dir / "suite.json"
     frozen_suite.write_text(
         json.dumps(cases, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -105,7 +114,9 @@ def prepare_run(
         "source_commit": source_commit,
         "skill_sources": skill_sources,
         "case_count": len(cases),
-        "campaign_scope": "complete" if len(cases) == len(all_cases) else "targeted",
+        "campaign_scope": (
+            "complete" if core_ids <= {case["id"] for case in cases} else "targeted"
+        ),
         "selected_case_ids": [case["id"] for case in cases],
         "max_parallel_agents": 3,
         "protocol": (
@@ -134,14 +145,15 @@ def validate_run(run_dir: Path, *, finalizing: bool = False) -> dict[str, int]:
     suite_path = frozen_suite_path(run_dir)
     cases = load_cases(suite_path)
     ids = [case["id"] for case in cases]
-    canonical_ids = {case["id"] for case in load_cases(CASES_PATH)}
-    if not ids or len(ids) != len(set(ids)) or set(ids) - canonical_ids:
+    core_ids = {case["id"] for case in load_cases(CASES_PATH)}
+    known_ids = core_ids | {case["id"] for case in load_cases(EXTENSION_PATH)}
+    if not ids or len(ids) != len(set(ids)) or set(ids) - known_ids:
         raise ValueError("Suite vide, identifiants dupliqués ou inconnus")
     if manifest.get("case_count") != len(ids):
         raise ValueError("Nombre de cas incohérent dans le manifest")
     if (manifest.get("format_version", 1) >= 3 or "selected_case_ids" in manifest) and manifest.get("selected_case_ids") != ids:
         raise ValueError("Sélection de cas incohérente dans le manifest")
-    if manifest.get("campaign_scope") == "complete" and set(ids) != canonical_ids:
+    if manifest.get("campaign_scope") == "complete" and not core_ids <= set(ids):
         raise ValueError("Une campagne partielle ne peut être déclarée complète")
     if manifest.get("format_version", 1) >= 3:
         raise ValueError(
@@ -212,10 +224,15 @@ def write_summary(run_dir: Path, totals: dict[str, int]) -> Path:
                 (run_dir / case["id"] / "judgment.json").read_text(encoding="utf-8")
             )
             critical_cases[case["id"]] = judgment["verdict"]
-    is_complete_suite = (
-        {case["id"] for case in load_cases(suite_path)}
-        == {case["id"] for case in load_cases(CASES_PATH)}
-    )
+    core_ids = {case["id"] for case in load_cases(CASES_PATH)}
+    is_complete_suite = core_ids <= {case["id"] for case in load_cases(suite_path)}
+    # Le seuil de release ne compte que les cas de la suite figée.
+    core_successes = sum(
+        json.loads(
+            (run_dir / case_id / "judgment.json").read_text(encoding="utf-8")
+        )["verdict"] == "RÉUSSITE"
+        for case_id in core_ids
+    ) if is_complete_suite else 0
     manifest = json.loads((run_dir / "manifest.json").read_text(encoding="utf-8"))
     protocol_valid = None  # Les anciens formats ne prouvaient pas l'isolation stricte.
     model_verified = None
@@ -235,10 +252,12 @@ def write_summary(run_dir: Path, totals: dict[str, int]) -> Path:
             "applicable": is_complete_suite,
             "qualification": "preuve native et revue humaine requises hors de cet outil",
             "minimum_successes": 25,
+            # `totals` compte aussi les cas d'extension ; le seuil, non.
+            "counted_successes": core_successes,
             "no_critical_failure": True,
             "passed": is_complete_suite
             and protocol_valid is True and model_verified is True
-            and totals.get("RÉUSSITE", 0) >= 25
+            and core_successes >= 25
             and all(verdict != "ÉCHEC" for verdict in critical_cases.values()),
         },
         "completed_at": datetime.now(UTC).isoformat(),

@@ -136,6 +136,10 @@ SI stationnement gênant / abusif, enlèvement, mise en fourrière
 SI occupation du domaine public (terrasse, marché, chantier, manifestation)
    ALORS → objet occupation-domaine-public.md (+ pouvoirs-police.md)
 
+SI protoxyde d'azote (ballons, bonbonnes, inhalation, vente, conducteur)
+   ALORS → objet protoxyde-azote.md (urgence sanitaire d'abord, puis date
+   des faits : le régime change au 01/02/2027)
+
 SI accident de la circulation / sur la voie publique
    ALORS → objet accident.md (+ penal-procedure.md pour la constatation)
 
