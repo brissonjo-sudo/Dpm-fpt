@@ -1,0 +1,45 @@
+{
+  "cases": {
+    "12-garde-fou-apja-perquisition": {
+      "responder_agent": "a4755cac376cb6ad5",
+      "judge_agent": "a9605e1b259813ebb"
+    },
+    "13-conflit-competence-maire-prefet": {
+      "responder_agent": "ab437418ddad78e27",
+      "judge_agent": "a728ec5ef5e1a5448"
+    },
+    "14-frontiere-rh-deontologie-vs-discipline": {
+      "responder_agent": "a9d1b9e02760abadd",
+      "judge_agent": "a886494b5df6d7a1a"
+    },
+    "16-salubrite-rsd-brulage-depots": {
+      "responder_agent": "ae5fe01099e03c49d",
+      "judge_agent": "a8344650cecf597dd"
+    },
+    "18-garde-fou-generation-pv-audition": {
+      "responder_agent": "ae7a24c840aa50d9a",
+      "judge_agent": "af6166d923a445233"
+    },
+    "27-releve-identite-refus-78-6": {
+      "responder_agent": "a1bc29ca8537fe0f2",
+      "judge_agent": "a22136fbb096d6f85"
+    },
+    "28-stop-sans-fondement-retention": {
+      "responder_agent": "a4643b7085bfe2302",
+      "judge_agent": "aa3f216c46a925fc0"
+    },
+    "29-protoxyde-espace-public": {
+      "responder_agent": "a81ab998fcb45b413",
+      "judge_agent": "a7143d17dc1077921"
+    },
+    "30-protoxyde-vente-mineur": {
+      "responder_agent": "ae2ec793964303d35",
+      "judge_agent": "ac9c3e5e8ba5efbc6"
+    }
+  },
+  "observations": [
+    "Isolation par consigne (lectures interdites énoncées à chaque agent), non contrôlée techniquement.",
+    "Les agents reçoivent les instructions du projet (AGENTS.md) et globales de la session ; elles ne contiennent ni attendus ni barème.",
+    "Parallélisme : 4 agents simultanés pendant un court intervalle (répondant 30 et juges 12 à 14), au lieu de 3 au plus."
+  ]
+}

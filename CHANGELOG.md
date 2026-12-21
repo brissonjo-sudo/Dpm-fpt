@@ -32,6 +32,17 @@ Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 - `tests/cas-extension.json` (cas 29 et 30), hors suite figée et hors seuil de
   release.
 
+### Validé : partiel ciblé, non comparable aux campagnes complètes
+
+- `tests/runs/claude-v1.1.0-partiel/` (commit `a528f68`) : **9 RÉUSSITE / 9**,
+  soit les 6 cas critiques (12, 13, 14, 18, 27, 28), le cas 16 et les 2 cas
+  d'extension (29, 30). Le seuil de release (25 sur 28) n'est pas mesuré.
+- Isolation par consigne, non contrôlée techniquement ; 4 agents simultanés
+  pendant un court intervalle au lieu de 3.
+- Non traité : la date de vérification des articles 53 et 73 du code de
+  procédure pénale diffère entre `penal-procedure.md` (2026-07-28) et le
+  registre (2026-06-30). Écart antérieur à la 1.1.0.
+
 ### Source de doctrine
 
 - Ministère de l'Intérieur, guide à l'usage des maires sur le protoxyde

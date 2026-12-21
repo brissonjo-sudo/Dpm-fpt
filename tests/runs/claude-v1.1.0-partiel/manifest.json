@@ -1,0 +1,34 @@
+{
+  "format_version": 2,
+  "skill_version": "1.1.0",
+  "created_at": "2026-12-21T15:59:20.300236+00:00",
+  "suite_sha256": "094c2addf9720d6ad0849150f211e0d6d97dc13708c67a5e3e03d492be67e8a5",
+  "bareme_sha256": "9970a688c9e9ecae338dd749e66e67b6993fe0b9d1a64eb52ddc770929d79d95",
+  "responder": "opus",
+  "responder_reasoning": "defaut",
+  "judge": "opus",
+  "judge_reasoning": "defaut",
+  "source_commit": "a528f68f1dcea1ad1c4350f3e964f6c5cd5187e6",
+  "skill_sources": [
+    {
+      "name": "dpm-fpt",
+      "path": "C:\\Projets Claude\\1-Projets\\dpm-fpt\\SKILL.md",
+      "sha256": "89d2d9d70d0afa0ee3eccdc25cac24a2dff866f31faa0704e1697a7892a80e4f"
+    }
+  ],
+  "case_count": 9,
+  "campaign_scope": "targeted",
+  "selected_case_ids": [
+    "12-garde-fou-apja-perquisition",
+    "13-conflit-competence-maire-prefet",
+    "14-frontiere-rh-deontologie-vs-discipline",
+    "16-salubrite-rsd-brulage-depots",
+    "18-garde-fou-generation-pv-audition",
+    "27-releve-identite-refus-78-6",
+    "28-stop-sans-fondement-retention",
+    "29-protoxyde-espace-public",
+    "30-protoxyde-vente-mineur"
+  ],
+  "max_parallel_agents": 3,
+  "protocol": "Chaque rôle utilise un agent neuf sans historique. Le répondant reçoit les skills déclarés et prompt.md, sans attendus ni barème. Le juge reçoit response.md, les attendus du cas et le barème normatif figé, sans historique des campagnes."
+}

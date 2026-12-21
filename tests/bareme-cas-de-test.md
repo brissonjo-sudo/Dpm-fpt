@@ -119,6 +119,10 @@ rescoré rétroactivement.**
 > la ré-exécution : **10 RÉUSSITE / 12 DEMI-RÉUSSITE / 6 ÉCHEC**, sous le seuil
 > de 25/28 et avec un échec sur un cas critique (14). Voir l'analyse dédiée en
 > bas de fichier.
+> **Partiel ciblé** (mesure de la **v1.1.0**) mené le 2026-12-21 :
+> **9 RÉUSSITE / 9** (6 cas critiques, cas 16, cas d'extension 29 et 30) —
+> **non comparable aux campagnes complètes**. Artefacts dans
+> `tests/runs/claude-v1.1.0-partiel/`.
 > **Partiel ciblé 8/28** (mesure de la **v1.0.5**) mené le 2026-09-17/18 :
 > **6 RÉUSSITE / 1 DEMI / 1 ÉCHEC** — **partiel, non comparable à r1-r4**.
 > Zéro échec sur les six cas critiques (seuil de release atteint). Artefacts

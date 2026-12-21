@@ -33,3 +33,5 @@ worktree.
   avant mesure.
 - Écart de conception : pas d'option `--cases` ; le fichier d'extension est lu
   d'office, ses cas ne sont joués que sur `--case-id`.
+- Phase 6 faite : 9 répondants et 9 juges Opus, 9 RÉUSSITE sur 9. Écart : 4
+  agents simultanés pendant un court intervalle (limite prévue : 3).

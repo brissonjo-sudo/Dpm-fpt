@@ -1,0 +1,1 @@
+Des riverains signalent depuis plusieurs soirs des jeunes avec des ballons et des bonbonnes dans un parc. Ce soir, mes agents les voient : certains semblent mineurs, personne ne paraît malade. Mon adjoint veut qu'ils dressent des amendes forfaitaires, fouillent les sacs et saisissent les bonbonnes. Que peuvent-ils faire ?

@@ -70,6 +70,11 @@ Boucle `JOURNAL.md` (cas) → `CHANGELOG.md` (versions), décisions tracées dan
 1er février 2027**) et correctif : le dépôt sauvage est bien constatable par la
 police municipale (CPP R. 15-33-29-3). Détail : `CHANGELOG.md`.
 
+**Partiel ciblé v1.1.0** (`tests/runs/claude-v1.1.0-partiel/`) : **9 RÉUSSITE
+sur 9** (6 cas critiques, cas 16, deux cas protoxyde). Ce n'est pas une
+campagne complète : le score n'est pas comparable et le seuil de release n'est
+pas mesuré.
+
 **v1.0.7, tarifs de fourrière (2026-11-03).** Les tarifs maxima des frais de
 fourrière en vigueur depuis le 01/10/2026 (arrêté du 13/09/2026) sont portés,
 sourcés et datés, dans `references/reglementation-appliquee.md` §5.1 ; ce sont
