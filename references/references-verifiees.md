@@ -38,6 +38,13 @@
 
 ---
 
+> **Veille du 2026-12-21** : **82 identifiants** recontrôlés par l'API
+> Légifrance ; **aucun changement** depuis le 2026-11-03. Une inexactitude
+> corrigée hors delta (**CSI L. 512-5**, §8). Ajouts : §10 (protoxyde d'azote,
+> conduite) et lignes dépôts de déchets du §9.
+
+---
+
 ## ⚠️ Alerte vigueur — réécriture du Code de procédure pénale
 
 Tous les articles du **CPP** listés ci-dessous portent, sur Légifrance, la
@@ -285,7 +292,7 @@ consultation directe de Légifrance le 2026-09-14** et portées ici.
 | **CGCT L. 2131-1** | **Caractère exécutoire** des actes des communes : publication ou notification et, pour les actes de L. 2131-2, transmission au préfet | 01/07/2022 (ord. n° 2021-1310) | LEGIARTI000044190563 |
 | **CGCT L. 2131-6** | **Déféré préfectoral** : le préfet défère au tribunal administratif les actes de L. 2131-2 qu'il estime contraires à la légalité, dans les **deux mois** de leur transmission | 01/07/2022 (texte modificateur non lu explicitement sur la page — probable ord. n° 2021-1310) | LEGIARTI000044190539 |
 | **CGCT L. 2212-5** | Missions des agents PM et organisation des services : **renvoi au titre Ier du livre V du CSI** | 01/05/2012 (ord. n° 2012-351) | LEGIARTI000025543324 |
-| **CSI L. 512-5** | **Convention intercommunale de coordination**, en substitution de L. 512-4, quand des agents PM sont mis à disposition de plusieurs communes — ne fixe pas les plages horaires d'intervention | 27/05/2021 (loi n° 2021-646) | LEGIARTI000043540455 (l'identifiant `LEGIARTI000041411429` cité en branche renvoie vers cette version courante) |
+| **CSI L. 512-5** | **Convention intercommunale de coordination**, en substitution de L. 512-4, quand des agents PM sont mis à disposition de plusieurs communes — ne fixe pas les plages horaires d'intervention | 27/05/2021 (loi n° 2021-646) | LEGIARTI000043540455 (`LEGIARTI000041411429` désigne la version close du 29/12/2019 au 27/05/2021 ; la version courante ajoute le syndicat de communes de L. 512-1-2) |
 
 > **Pointe de vigilance L. 512-2 / L. 512-4 / L. 512-5** : deux branches
 > rattachaient les plages horaires d'intervention de la PM à « L. 512-2 et
@@ -319,20 +326,25 @@ Légifrance le 2026-09-17** et portés ici.
 |---|---|---|---|
 | **Code de la route L. 413-1** | **Grand excès de vitesse** : dépasser la vitesse maximale autorisée de **50 km/h ou plus** est un **délit dès la première infraction** (3 mois d'emprisonnement, 3 750 € d'amende, confiscation et suspension du permis possibles) | 31/12/2025 | LEGIARTI000051877176 |
 | **CSI R. 511-1** | Habilitation des agents PM à constater par PV, notamment les contraventions de **CP R. 610-5** relatives aux **arrêtés de police municipale pris par le maire ou par le préfet** (CGCT art. L. 2215-1, 1° à 3°) — **ne couvre pas** un arrêté pris par le président d'EPCI | 01/01/2014 | LEGIARTI000028285997 |
-| **Code pénal R. 633-6** | Dépôt d'ordures/déchets hors des conditions fixées par l'autorité compétente (contravention de 3ᵉ classe) — **ne figure pas** dans la liste des contraventions constatables par la PM au titre de R. 511-1 | 05/06/2026 | LEGIARTI000054196263 |
+| **Code pénal R. 633-6** | Déchets présentés à la collecte sans respecter les conditions fixées (contravention de 3ᵉ classe) — **pas le dépôt sauvage** ; hors de la liste de CPP R. 15-33-29-3 | 05/06/2026 | LEGIARTI000054196263 |
+| **CPP R. 15-33-29-3** | Contraventions du code pénal constatables par la PM sans acte d'enquête, dont au 5° l'abandon de déchets (R. 634-2, R. 635-8, R. 644-2 ; la liste cite encore R. 632-1, abrogé au 05/06/2026, `LEGIARTI000042663108`, et ne vise pas R. 633-6) ; lu le 2026-12-21 | 03/08/2026 | LEGIARTI000054602886 |
+| **Code pénal R. 634-2** | Dépôt ou abandon de déchets hors des emplacements adaptés (4ᵉ classe) ; lu le 2026-12-21 | 14/12/2020 | LEGIARTI000042662252 |
+| **Code pénal R. 635-8** | Même fait avec transport par véhicule, ou épave (5ᵉ classe) ; lu le 2026-12-21 | 21/06/2010 | LEGIARTI000022375979 |
+| **Code pénal R. 644-2** | Objets ou déchets laissés sur la voie publique et entravant le passage (4ᵉ classe) ; lu le 2026-12-21 | 14/12/2020 | LEGIARTI000042663117 |
 
 > **Grand excès de vitesse — conséquence métier** : la bascule en délit
 > interdit le PV de simple contravention ; l'agent constate et rend compte
 > immédiatement à l'OPJ (art. 21-2 CPP), sans acte d'enquête ni de garde à
 > vue. Portée dans `reglementation-appliquee.md` §5.1.
 >
-> **CSI R. 511-1 / CP R. 610-5 / CP R. 633-6** : la verbalisation directe
+> **CSI R. 511-1 / CP R. 610-5** (note refondue le 2026-12-21) : la verbalisation directe
 > « sur le RSD » (règlement sanitaire départemental, arrêté préfectoral) et
 > sur les arrêtés municipaux de salubrité repose sur R. 511-1, **restreinte
 > aux arrêtés du maire ou du préfet** — un arrêté du président d'EPCI n'y
-> figure pas nommément. R. 633-6 (dépôt sauvage) est une contravention
-> pénale distincte, non listée par R. 511-1 : sa constatation par la PM
-> reste à vérifier au cas par cas, pas présumée. Portée dans
+> figure pas nommément. Le premier alinéa de R. 511-1 ouvre en outre les
+> contraventions de CPP R. 15-33-29-3, dont le **dépôt sauvage** (R. 634-2,
+> R. 635-8, R. 644-2). La rédaction antérieure, qui assimilait le dépôt
+> sauvage à R. 633-6, était erronée. Portée dans
 > `reglementation-appliquee.md` §5.3.
 >
 > **Transfert EPCI (CGCT L. 5211-9-2, au socle §1)** : l'article distingue
@@ -344,10 +356,30 @@ Légifrance le 2026-09-17** et portés ici.
 > constatent par PV les contraventions à un arrêté du **président** d'EPCI :
 > CSI L. 511-1 (au socle §3) ne vise que les « arrêtés de police du
 > **maire** ». **Question ouverte, non tranchée par cette version** :
-> l'habilitation générale de R. 511-1 (arrêtés du maire ou du préfet) ne se
+> l'habilitation de R. 511-1 relative aux arrêtés (maire ou préfet) ne se
 > transpose pas d'elle-même à un arrêté du président d'EPCI ; à vérifier via
 > `recherche-juridique` avant tout acte fondé sur un tel arrêté. Portée dans
 > `pouvoirs-police.md` §4.1.
+
+## 10. Protoxyde d'azote et conduite (loi n° 2026-798), vérifié le 2026-12-21
+
+| Référence | Objet | En vigueur depuis | Identifiant |
+|---|---|---|---|
+| **CSP L. 3611-1** | Provocation d'un mineur à l'usage détourné d'un produit de consommation courante | 03/06/2021 | LEGIARTI000043619215 |
+| **CSP L. 3611-2** | Quantité maximale vendue aux particuliers, fixée par arrêté | 03/06/2021 | LEGIARTI000043619211 |
+| **CSP L. 3611-3** (jusqu'au 31/01/2027) | Vente interdite aux mineurs et dans les débits de boissons et de tabac ; détention et transport par un particulier au-delà du seuil | 20/08/2026 | LEGIARTI000054724933 |
+| **CSP L. 3611-3** (à compter du 01/02/2027) | Interdiction de principe et peines aggravées | 01/02/2027 | LEGIARTI000054728294 |
+| **CSP L. 3611-4** | Délit d'inhalation | 20/08/2026 | LEGIARTI000054724782 |
+| **CSP L. 3611-5** | Provocation au délit d'inhalation | 20/08/2026 | LEGIARTI000054724786 |
+| **CSI L. 333-4** | Fermeture préfectorale (faculté) aux fins de prévenir des troubles graves à l'ordre public liés aux conditions d'exploitation | 20/08/2026 | LEGIARTI000054724791 |
+| **CR L. 237-1** | Conduite malgré une consommation manifeste (ivresse, stupéfiants, substances listées) | 20/08/2026 | LEGIARTI000054724812 |
+| **CR L. 237-2** | Peines complémentaires du délit de L. 237-1 | 20/08/2026 | LEGIARTI000054724807 |
+| **CPP art. 495-17** | Amende forfaitaire délictuelle : pas pour les mineurs | 26/01/2022 | LEGIARTI000045072378 |
+| **Arrêté du 19/07/2023** | Cartouches de 8,6 g au plus, boîte de 10 au plus | 01/01/2024 | JORFTEXT000047873395 |
+
+> **Échéance au 01/02/2027** : basculer sur la seconde version de L. 3611-3 et
+> vérifier la publication du décret des dérogations professionnelles.
+> **Non vérifié** : liste des substances de CR L. 237-1.
 
 ## Références restées « non confirmées » (revue de rentrée)
 

@@ -1,0 +1,1 @@
+Nous sommes en décembre 2026. Des parents affirment qu'une épicerie proche d'un collège vend du protoxyde d'azote à des élèves. Le maire me demande de faire fermer le commerce dès demain. Que proposez-vous, et qu'est-ce qui changera début 2027 ?

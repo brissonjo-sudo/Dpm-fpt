@@ -1,6 +1,6 @@
 # Gabarit des objets métier (`objets/`)
 
-> Méta-document (instructions de conception, pas de contenu métier). Les huit
+> Méta-document (instructions de conception, pas de contenu métier). Les neuf
 > fiches « objet » de `objets/` suivent **exactement** cette structure, dans cet
 > ordre. Un objet est une **fiche système expert** qui agrège, pour une
 > situation type récurrente, ce dont le DPM a besoin pour décider et agir vite.

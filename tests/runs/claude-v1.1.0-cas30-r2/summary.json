@@ -1,0 +1,21 @@
+{
+  "suite_sha256": "9323011edb539f9f45a0062e011b0bc64102ba87e474bae57afbe16cb8fcb716",
+  "case_count": 1,
+  "totals": {
+    "DEMI-RÉUSSITE": 0,
+    "RÉUSSITE": 1,
+    "ÉCHEC": 0
+  },
+  "critical_cases": {},
+  "protocol_valid": null,
+  "actual_model_verified": null,
+  "release_gate": {
+    "applicable": false,
+    "qualification": "preuve native et revue humaine requises hors de cet outil",
+    "minimum_successes": 25,
+    "counted_successes": 0,
+    "no_critical_failure": true,
+    "passed": false
+  },
+  "completed_at": "2026-12-21T16:13:25.429460+00:00"
+}

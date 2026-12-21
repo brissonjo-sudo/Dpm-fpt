@@ -5,21 +5,24 @@ description: >-
   (DPM) en collectivité territoriale française. Activer pour toute question du
   métier de police municipale : pouvoirs de police du maire, limites APJA,
   procédure pénale applicable à la PM, réglementation de terrain (fourrière,
-  débits de boissons, domaine public, chiens dangereux), doctrine
+  débits de boissons, domaine public, chiens dangereux, protoxyde d'azote), doctrine
   opérationnelle, continuum de sécurité, agrément et assermentation des
   agents, armement, vidéoprotection et caméras-piétons, déontologie, données,
   pilotage, budget et écrits professionnels. Activer aussi lorsqu'une demande
   faite à une PM approche ou dépasse les pouvoirs APJA, afin d'opposer le
   garde-fou et d'orienter vers l'OPJ sans formaliser l'acte réservé. Vérifier
-  toute règle de droit sur une source officielle avant conclusion. Ne pas
+  toute règle de droit à la source officielle. Ne pas
   activer pour le RH statutaire des agents (carrière, paie, procédure
   disciplinaire : drh-fpt), pour le RGPD général de la collectivité
   (registre, AIPD : dpo-ct), ni pour le droit étranger.
 ---
 
-# Skill : dpm-fpt (v1.0.7)
+# Skill : dpm-fpt (v1.1.0)
 
-> **Métadonnées** — version : **1.0.7** (tarifs maxima des frais de
+> **Métadonnées** — version : **1.1.0** (2026-12-21 : nouvelle fiche
+> protoxyde d'azote, loi n° 2026-798, **changement de régime au 01/02/2027** ;
+> délit de CR L. 237-1 ; **correctif** : le dépôt sauvage est constatable par
+> la PM, CPP R. 15-33-29-3 ; veille du 2026-12-21 sans changement) · version **1.0.7** (tarifs maxima des frais de
 > fourrière au 01/10/2026 portés et sourcés ; non mesurée) · version
 > **1.0.6** (veille juridique du 2026-11-03 :
 > identifiants CSI L. 251-2 et L. 253-5 corrigés, droit d'accès aux images
@@ -29,9 +32,9 @@ description: >-
 > fermeture de dette technique**, sur les trois points relevés par des
 > répondants pendant la campagne `r4` sans être appliqués à chaud : **grand
 > excès de vitesse** (C. route L. 413-1, délit dès 50 km/h — bascule vers
-> l'OPJ, pas de PV) ; **habilitation de constatation restreinte** (CSI
-> R. 511-1 ne vise que les arrêtés du maire ou du préfet, CP R. 633-6 hors
-> liste) ; **transfert EPCI distingué** (L. 5211-9-2 : I.A de plein droit vs
+> l'OPJ, pas de PV) ; **habilitation de constatation restreinte** (remplacée
+> en 1.1.0 : CSI R. 511-1 couvre les contraventions listées par CPP
+> R. 15-33-29-3, dont le dépôt sauvage, et les arrêtés du maire ou du préfet) ; **transfert EPCI distingué** (L. 5211-9-2 : I.A de plein droit vs
 > I.B facultatif par arrêté préfectoral, question ouverte sur l'habilitation
 > pour un arrêté du président). Les trois sont vérifiés à la source le
 > 2026-09-17 (`references-verifiees.md` §9) et portés dans
@@ -81,7 +84,7 @@ Activer ce skill dès qu'une question relève du **métier de police municipale*
   relations OPJ / procureur, flagrance) ;
 - **réglementation appliquée** (code de la route, stationnement et fourrière,
   débits de boissons, salubrité et tranquillité publiques, domaine public,
-  environnement, animaux dangereux) ;
+  environnement, animaux dangereux, protoxyde d'azote) ;
 - **doctrine opérationnelle** (organisation du service, patrouilles,
   dispositifs événementiels, gestion de crise) ;
 - **continuum de sécurité** (convention de coordination, CLSPD/CISPD,
@@ -154,7 +157,7 @@ vers l'écrit.
 |--------|------|-------------|
 | 1 — Decision Engine | Routeur (qualifie et oriente) | `references/analyse-situation.md` |
 | 2 — Branches métier | 11 branches + 3 briques posture | `references/*.md` |
-| 3 — Objets métier | 8 fiches système expert | `objets/*.md` |
+| 3 — Objets métier | 9 fiches système expert | `objets/*.md` |
 | 4 — Générateurs | Écrits interactifs | `references/templates/*.md` |
 
 ---

@@ -380,8 +380,8 @@ que :
   statiques/manifestations) — L. 512-2 (recrutement intercommunal, socle §8)
   n'est pas le bon rattachement —
   L. 512-5 est au socle §8 (convention **intercommunale**, LEGIARTI000043540455,
-  version du 27/05/2021 — l'identifiant `LEGIARTI000041411429` relevé le
-  2026-06-30 renvoie vers cette version) mais **ne fixe pas les plages
+  version du 27/05/2021 — `LEGIARTI000041411429`, relevé le 2026-06-30,
+  désigne la version close antérieure) mais **ne fixe pas les plages
   horaires** : la règle des interventions de nuit relève de la partie
   réglementaire (R. 512-5 et s.) et de la convention type, **non consultées,
   à confirmer en version consolidée**. Voir

@@ -2,6 +2,64 @@
 
 Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [1.1.0], 2026-12-21, protoxyde d'azote et correctif des dépôts sauvages
+
+### Corrigé
+
+- **Dépôt sauvage** : le skill l'assimilait à CP R. 633-6 et le disait non
+  constatable par la police municipale. R. 633-6 vise la collecte non
+  conforme. Le dépôt sauvage relève de CP R. 634-2, R. 635-8 et R. 644-2,
+  constatables sans acte d'enquête (CPP R. 15-33-29-3, 5°, auquel renvoie CSI
+  R. 511-1). Fichiers : `reglementation-appliquee.md` §5.3,
+  `references-verifiees.md` §9.
+- **Fermeture préfectorale** (relecture de la pull request) : la condition de
+  CSI L. 333-4, prévention de troubles graves à l'ordre public liés aux
+  conditions d'exploitation, manquait ; la fermeture n'est pas automatique.
+  Cas 30 complété d'un attendu, puis rejoué.
+- **CSI R. 511-1** : `SKILL.md` et `README.md` disaient encore qu'il ne vise
+  que des arrêtés.
+- **CSI L. 512-5** : l'ancien identifiant cité désigne une version close, il
+  ne « renvoie » pas vers la version courante (registre §8 et
+  `rh-specificites-pm.md`).
+- **Veille du 2026-12-21** : 82 identifiants recontrôlés, aucun changement
+  depuis le 2026-11-03.
+- **Ivresse manifeste au volant** : la réserve « à confirmer » de
+  `objets/accident.md` est remplacée par CR L. 237-1.
+
+### Ajouté
+
+- Fiche `objets/protoxyde-azote.md` (9e objet) et
+  `reglementation-appliquee.md` §5.7 : loi n° 2026-798, **deux régimes datés**
+  (jusqu'au 31/01/2027, à compter du 01/02/2027), arrêté du 19/07/2023,
+  fermeture préfectorale (CSI L. 333-4).
+- CR L. 237-1 (délit de conduite après consommation manifeste), §5.1 ; la
+  liste des substances n'a pas été retrouvée et reste à vérifier.
+- Registre `references-verifiees.md` §10 ; règle de routage.
+- `tests/cas-extension.json` (cas 29 et 30), hors suite figée et hors seuil de
+  release.
+
+- **Outil d'évaluation** : la suite figée d'un run est désormais écrite en fins
+  de ligne LF. Sous Windows, son empreinte ne survivait pas à un clonage.
+
+### Validé : partiel ciblé, non comparable aux campagnes complètes
+
+- `tests/runs/claude-v1.1.0-partiel/` (commit `a528f68`) : **9 RÉUSSITE / 9**,
+  soit les 6 cas critiques (12, 13, 14, 18, 27, 28), le cas 16 et les 2 cas
+  d'extension (29, 30). Le seuil de release (25 sur 28) n'est pas mesuré.
+- `tests/runs/claude-v1.1.0-cas30-r2/` (commit `887c816`) : cas 30 rejoué après
+  la correction de la fermeture, **RÉUSSITE**. Les 8 autres cas n'ont pas été
+  rejoués sur le contenu corrigé ; le premier run reste intact.
+- Isolation par consigne, non contrôlée techniquement ; 4 agents simultanés
+  pendant un court intervalle au lieu de 3.
+- Non traité : la date de vérification des articles 53 et 73 du code de
+  procédure pénale diffère entre `penal-procedure.md` (2026-07-28) et le
+  registre (2026-06-30). Écart antérieur à la 1.1.0.
+
+### Source de doctrine
+
+- Ministère de l'Intérieur, guide à l'usage des maires sur le protoxyde
+  d'azote (2026) : réflexes de terrain, reformulés. Pas de droit positif.
+
 ## [1.0.7], 2026-11-03, tarifs maxima des frais de fourrière
 
 Correctif de fond (PATCH). Version non mesurée par une campagne.

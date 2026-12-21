@@ -26,7 +26,7 @@ confirmer en version consolidée ».
 
 1. **Decision Engine** — `references/analyse-situation.md` (routeur, appelé en premier).
 2. **Branches métier** — 11 branches + 3 briques posture dans `references/`.
-3. **Objets métier** — 8 fiches système expert dans `objets/`.
+3. **Objets métier** — 9 fiches système expert dans `objets/`.
 4. **Générateurs** — modèles Markdown interactifs dans
    `references/templates/`.
 
@@ -65,6 +65,17 @@ Boucle `JOURNAL.md` (cas) → `CHANGELOG.md` (versions), décisions tracées dan
 
 ## Version
 
+**v1.1.0, protoxyde d'azote (2026-12-21).** Nouvelle fiche
+`objets/protoxyde-azote.md` (loi n° 2026-798, **changement de régime au
+1er février 2027**) et correctif : le dépôt sauvage est bien constatable par la
+police municipale (CPP R. 15-33-29-3). Détail : `CHANGELOG.md`.
+
+**Partiel ciblé v1.1.0** (`tests/runs/claude-v1.1.0-partiel/`) : **9 RÉUSSITE
+sur 9** (6 cas critiques, cas 16, deux cas protoxyde). Ce n'est pas une
+campagne complète : le score n'est pas comparable et le seuil de release n'est
+pas mesuré. Après une correction sur la fermeture préfectorale, seul le cas 30
+a été rejoué (`tests/runs/claude-v1.1.0-cas30-r2/`, réussite).
+
 **v1.0.7, tarifs de fourrière (2026-11-03).** Les tarifs maxima des frais de
 fourrière en vigueur depuis le 01/10/2026 (arrêté du 13/09/2026) sont portés,
 sourcés et datés, dans `references/reglementation-appliquee.md` §5.1 ; ce sont
@@ -83,9 +94,11 @@ choix du titre et délai : `dpo-ct`) ; alertes datées frais de fourrière, conc
 - **Grand excès de vitesse** (C. route L. 413-1, `LEGIARTI000051877176`) :
   50 km/h ou plus au-dessus de la vitesse maximale est un **délit dès la
   première infraction** — pas de PV, compte rendu immédiat à l'OPJ.
-- **Habilitation de constatation restreinte** : CSI R. 511-1 ne vise que les
-  arrêtés du **maire ou du préfet** (CP R. 610-5) ; CP R. 633-6 (dépôt
-  sauvage, réécrit le 05/06/2026) n'y figure pas.
+- **Habilitation de constatation** *(1.0.5, remplacé en 1.1.0)* : CSI R. 511-1
+  vise les contraventions listées par CPP R. 15-33-29-3, dont le **dépôt
+  sauvage** (CP R. 634-2, R. 635-8, R. 644-2), et, pour les arrêtés, ceux du
+  **maire ou du préfet** (CP R. 610-5). CP R. 633-6 vise la **collecte non
+  conforme** et ne figure pas dans la liste.
 - **Transfert EPCI distingué** : CGCT L. 5211-9-2 sépare le transfert de
   plein droit (I.A) du transfert facultatif par arrêté préfectoral (I.B) ;
   question ouverte signalée sur l'habilitation de la PM à constater un
@@ -152,7 +165,7 @@ nécessaires (`SKILL.md`, `agents/openai.yaml`, `references/`, `objets/`).
 ## Préparation locale des sources
 
 Les évolutions génériques de l’évaluateur et du packager sont décrites dans
-[la note du13octobre2026](docs/assainissement-sources-2026-10-13.md). Elles restent
+[la note du 13 octobre 2026](docs/assainissement-sources-2026-10-13.md). Elles restent
 préparatoires, sans qualification ou publication nouvelle du runtime.
 
 ## Licence

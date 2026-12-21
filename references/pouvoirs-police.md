@@ -109,8 +109,8 @@ autorité incompétente est entachée d'illégalité, quel que soit son contenu.
     président de l'EPCI** (IV) — pas de transfert automatique, pas
     d'opposition à six mois.
   - **Question ouverte** : le texte ne dit pas que les agents PM constatent
-    par PV les contraventions à un arrêté **du président d'EPCI**. L'habilitation
-    générale de constatation (CSI R. 511-1) ne vise que les arrêtés « du
+    par PV les contraventions à un arrêté **du président d'EPCI**. Pour les arrêtés,
+    l'habilitation de constatation (CSI R. 511-1) ne vise que ceux « du
     maire ou du préfet » (détail dans `reglementation-appliquee.md` §5.3)
     — elle ne se transpose pas d'elle-même à un arrêté du président.
     À vérifier via `recherche-juridique` avant tout acte fondé sur un tel

@@ -39,3 +39,5 @@
 *.mp4    binary
 # Texte officiel de l'EUPL (Commission européenne) : conservé octet pour octet.
 LICENCE.fr.txt -text -whitespace
+# Run figé avec des CRLF : octets conservés, l'empreinte de la suite en dépend.
+tests/runs/claude-v1.1.0-partiel/** -text

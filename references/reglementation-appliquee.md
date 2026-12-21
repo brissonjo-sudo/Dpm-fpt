@@ -43,6 +43,8 @@
   quelle preuve, quelle autorité.
 - Chien ou animal dangereux, divagation, morsure : mesures administratives
   mobilisables par le maire et rôle d'exécution de l'agent PM.
+- Protoxyde d'azote : inhalation, vente, détention, déchets, fermeture d'un
+  commerce, arrêté local.
 
 ---
 
@@ -95,8 +97,9 @@ pratiques) relève des objets dédiés, à consulter en complément :
 | Débit de boissons, fermeture administrative, autres commerces réglementés | `objets/commerce.md` |
 | Chien dangereux, divagation, morsure | `objets/police-chiens.md` |
 | Occupation du domaine public (terrasse, marché, chantier, manifestation) | `objets/occupation-domaine-public.md` |
+| Protoxyde d'azote (consommation, vente, bonbonnes, conducteur) | `objets/protoxyde-azote.md` |
 
-> Ces quatre fiches existent (couche 3, `objets/`). Le routeur
+> Ces cinq fiches existent (couche 3, `objets/`). Le routeur
 > (`analyse-situation.md`) y pointe. Lire l'objet dès qu'une checklist
 > opérationnelle fine est demandée ; la présente branche pose le cadre de
 > fond et ne le duplique pas.
@@ -189,6 +192,16 @@ pratiques) relève des objets dédiés, à consulter en complément :
   l'OPJ (dépistage, vérifications complexes, garde à vue le cas échéant) →
   garde-fou APJA (§6) dès que le contrôle dépasse la simple constatation.
   Détail procédural → `penal-procedure.md`.
+- **Conduite malgré une consommation manifeste** : **CR L. 237-1**
+  (`LEGIARTI000054724812`, en vigueur depuis le 20/08/2026, loi n° 2026-798,
+  lu le 2026-12-21) regroupe en un **délit** (3 ans et 9 000 €, retrait de la
+  moitié des points) la conduite en état d'ivresse manifeste, après usage manifeste de stupéfiants, ou après
+  consommation manifeste, détournée ou excessive, d'une substance psychoactive
+  **inscrite sur une liste** fixée dans les conditions d'un décret en Conseil
+  d'État ; 5 ans et 15 000 € en cas de cumul avec l'ivresse ; immobilisation
+  possible. La PM constate des faits et rend compte (art. 21-2 CPP). La liste
+  n'a pas été retrouvée le 2026-12-21 : **ne pas présumer** qu'une substance,
+  dont le protoxyde d'azote, y figure.
 - **Détail opérationnel fourrière** (procédure d'enlèvement, gardiennage,
   délais de réclamation, frais) → `objets/fourriere.md`.
 
@@ -257,14 +270,18 @@ pratiques) relève des objets dédiés, à consulter en complément :
   ARS) ; la PM constate et signale, elle n'instruit pas ces procédures
   longues.
 - **Dépôts sauvages de déchets** : qualification pénale et police
-  administrative combinées (code de l'environnement, code pénal) ;
-  vérifier le texte exact mobilisé selon la nature du dépôt avant de
-  qualifier. **Code pénal R. 633-6** (`LEGIARTI000054196263`, en vigueur
-  depuis le 05/06/2026, *vérifié le 2026-09-17*) sanctionne le dépôt hors des
-  conditions fixées par l'autorité compétente (3ᵉ classe) — **cette
-  contravention ne figure pas** dans la liste que l'agent PM peut constater
-  au titre de R. 511-1 (ci-dessous) : sa constatation par la PM n'est pas
-  présumée, à vérifier au cas par cas via `recherche-juridique`.
+  administrative combinées (code de l'environnement, code pénal). **L'agent PM
+  peut les constater par procès-verbal**, sur le territoire communal et sans
+  acte d'enquête : **CPP R. 15-33-29-3, 5°** (`LEGIARTI000054602886`, version
+  du 03/08/2026), auquel renvoie **CSI R. 511-1**, vise **CP R. 634-2** (dépôt
+  ou abandon hors des emplacements adaptés, 4ᵉ classe), **R. 635-8** (avec
+  transport par véhicule, 5ᵉ classe) et **R. 644-2** (objets ou déchets
+  entravant la voie publique, 4ᵉ classe). *Lus le 2026-12-21.*
+- **Ne pas confondre avec la collecte non conforme** : **CP R. 633-6**
+  (`LEGIARTI000054196263`, version du 05/06/2026) vise le déchet présenté à la
+  collecte sans respecter les conditions fixées (contenant, jours, horaires,
+  tri). Ce texte **ne figure pas** dans la liste de R. 15-33-29-3 : sa
+  constatation par la PM n'est pas présumée.
 - **Agent PM** : constate (RSD, arrêtés municipaux de salubrité), peut
   relever une infraction dans la limite de ses pouvoirs APJA ; les mesures
   de fond (mise en demeure de travaux, évacuation d'un immeuble en péril)
@@ -273,7 +290,9 @@ pratiques) relève des objets dédiés, à consulter en complément :
   depuis le 01/01/2014, *vérifié le 2026-09-17*) permet la constatation des
   contraventions de **CP R. 610-5** relatives aux arrêtés de police
   **restreinte aux arrêtés pris par le maire ou par le préfet** (CGCT
-  L. 2215-1, 1° à 3°). Un arrêté pris par une autre autorité (président
+  L. 2215-1, 1° à 3°). Le même article ouvre aussi, par son premier alinéa,
+  les contraventions du code pénal énumérées à **CPP R. 15-33-29-3** (dont
+  l'abandon de déchets ci-dessus). Un arrêté pris par une autre autorité (président
   d'EPCI notamment, `pouvoirs-police.md` §4.1) **n'entre pas dans ce
   champ** : ne pas présumer la constatation directe « sur le RSD » ou sur un
   arrêté de salubrité pris hors maire/préfet sans vérification préalable.
@@ -363,6 +382,54 @@ pratiques) relève des objets dédiés, à consulter en complément :
   sa propre initiative.
 - **Détail opérationnel** (procédure de capture, fourrière animale,
   évaluation comportementale, permis de détention) → `objets/police-chiens.md`.
+
+### 5.7 Protoxyde d'azote (usage détourné)
+
+Textes issus ou modifiés par la **loi n° 2026-798 du 18/08/2026**
+(`JORFTEXT000054707332`), lus le 2026-12-21 ; identifiants au registre §10.
+Déroulé de terrain → `objets/protoxyde-azote.md`. **Raisonner à la date des
+faits** : deux régimes se succèdent.
+
+| Fait | Jusqu'au 31/01/2027 | À compter du 01/02/2027 |
+|---|---|---|
+| Vente ou offre | Interdite aux mineurs partout (preuve de majorité exigée) et à tous dans les débits de boissons et de tabac ; accessoires d'extraction interdits (L. 3611-3) | **Interdiction de principe** de céder ou d'offrir, quel que soit le conditionnement |
+| Détention, transport | Interdits au particulier **au-delà** de la quantité autorisée (L. 3611-3 et L. 3611-2) | **Interdits**, quel que soit le conditionnement ; accessoires compris |
+| Peines (L. 3611-3) | 2 ans et 7 500 € | 2 ans et 15 000 € ; 3 ans et 30 000 € (mineurs ; dans les établissements d'enseignement ou locaux de l'administration, ou à leurs abords lors des entrées et sorties ou dans un temps très voisin ; vente en ligne) ; 5 ans et 100 000 € en bande organisée |
+| Amende forfaitaire délictuelle | 500 € (400 € minorée, 1 000 € majorée) | 800 € (640 €, 1 600 €), hors circonstances aggravantes |
+
+- **Quantité autorisée à la vente aux particuliers** : arrêté du 19/07/2023
+  (`JORFTEXT000047873395`, en vigueur depuis le 01/01/2024), art. 3 : cartouches
+  de **8,6 g au plus**, boîte de **10 au plus** par acte de vente, aucun autre
+  conditionnement ; ventes aux professionnels de l'alimentation et de la
+  restauration exclues (art. 1).
+- **Dérogations professionnelles à partir de 2027** : renvoyées à un décret
+  **non vérifié** au 2026-12-21.
+- **Inhalation** hors acte médical (**L. 3611-4**, déjà applicable) : délit,
+  1 an et 3 750 € ; amende forfaitaire de 500 € (400 €, 1 000 €) ; 5 ans et
+  75 000 € pour les personnes dépositaires de l'autorité publique, chargées
+  d'une mission de service public ou certains personnels de transport, dans ou
+  à l'occasion de leurs fonctions.
+- **Provocation** : à l'inhalation ou présentation favorable (**L. 3611-5**),
+  2 ans et 15 000 €, 3 ans et 30 000 € si provocation directe contre un mineur
+  ou dans les établissements visés et, lors des entrées et sorties ou dans un
+  temps très voisin, à leurs abords ; provocation d'un mineur à
+  l'usage détourné d'un produit de consommation courante (**L. 3611-1**),
+  15 000 €.
+- **Police municipale** : au 2026-12-21, aucun texte lu ne l'habilite à
+  constater ces délits par procès-verbal ni à relever l'amende forfaitaire (CSI
+  L. 511-1 ne vise, pour le procès-verbal, que des contraventions) → constat des
+  faits, compte rendu immédiat à l'OPJ (art. 21-2 CPP), rapport. **À réexaminer
+  au 01/01/2029** : la nouvelle rédaction de CSI L. 511-1
+  (`LEGIARTI000052851626`, II 3°) ouvre à la PM la procédure d'amende
+  forfaitaire du nouveau code de procédure pénale. L'amende forfaitaire ne s'applique pas aux
+  mineurs (CPP art. 495-17).
+- **Fermeture d'un établissement** (**CSI L. 333-4**) : faculté du **préfet**
+  (préfet de police à Paris), **aux fins de prévenir les troubles graves à
+  l'ordre public** pouvant résulter d'un mésusage du protoxyde d'azote rendu
+  possible par les conditions d'exploitation ; une vente irrégulière ne la
+  justifie pas à elle seule. 1 mois au plus, après mise en demeure d'au moins 48 heures
+  restée sans effet, sauf urgence ou circonstances exceptionnelles ; 6 mois en
+  cas de réitération, prolongeables de 6 mois par le ministre de l'intérieur.
 
 ---
 

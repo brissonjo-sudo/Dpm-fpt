@@ -1,5 +1,6 @@
 """Contre-épreuves de la revue de la PR #11 : packager et barème figé."""
 
+import json
 import shutil
 import sys
 import tempfile
@@ -70,6 +71,39 @@ class BaremeTests(unittest.TestCase):
     def test_historique_residuel_refuse(self):
         with self.assertRaises(ValueError):
             eval_suite.normative_bareme("# Barème\n### Analyse du 1er run\n")
+
+
+
+class ExtensionTests(unittest.TestCase):
+    def setUp(self):
+        self.work = Path(tempfile.mkdtemp(dir=ROOT))
+        self.addCleanup(shutil.rmtree, self.work, ignore_errors=True)
+
+    def prepare(self, name, case_ids=None):
+        run = self.work / name
+        eval_suite.prepare_run(
+            run,
+            "modele-repondant",
+            "modele-juge",
+            skill_version="0.0.0",
+            responder_reasoning="moyen",
+            judge_reasoning="moyen",
+            source_commit="0" * 40,
+            skill_sources=[],
+            bareme_path=ROOT / "tests" / "bareme-cas-de-test.md",
+            case_ids=case_ids,
+        )
+        return json.loads((run / "manifest.json").read_text(encoding="utf-8"))
+
+    def test_extension_hors_de_la_suite_par_defaut(self):
+        manifest = self.prepare("complet")
+        self.assertEqual(manifest["case_count"], 28)
+        self.assertEqual(manifest["campaign_scope"], "complete")
+
+    def test_extension_selectionnable(self):
+        manifest = self.prepare("cible", ["29-protoxyde-espace-public"])
+        self.assertEqual(manifest["selected_case_ids"], ["29-protoxyde-espace-public"])
+        self.assertEqual(manifest["campaign_scope"], "targeted")
 
 
 if __name__ == "__main__":

@@ -628,6 +628,30 @@ Une entrée par cas, au format ci-dessous.
   972 = copie CACEM). §4 de `liste-RSD.md` enrichi des voies de secours.
 - Statut : intégré (v0.8.2)
 
+### 2026-12-21 : protoxyde d'azote et erreur sur le dépôt sauvage
+- Type : lacune (résolue) et erreur de fond (corrigée)
+- Branche : reglementation-appliquee + objet protoxyde-azote (+ socle)
+- Contexte : examen d'un guide ministériel destiné aux maires ; sujet laissé
+  en attente par l'audit du 2026-09-14 (B6).
+- Constat : la confrontation du guide au droit a fait apparaître que le skill
+  confondait dépôt sauvage (R. 634-2 et suivants) et collecte non conforme
+  (R. 633-6). Cause : la réécriture de R. 633-6 au 05/06/2026 a été lue sans
+  la liste de CPP R. 15-33-29-3 à laquelle renvoie CSI R. 511-1.
+- Action proposée : quand un article d'habilitation renvoie à une liste, lire
+  la liste avant de conclure à l'absence d'habilitation. Échéance à suivre :
+  01/02/2027 (CSP L. 3611-3).
+- Statut : intégré (v1.1.0)
+
+### 2026-12-21 : condition de finalité omise pour une fermeture préfectorale
+- Type : lacune (résolue)
+- Constat : CSI L. 333-4 a été résumé par sa compétence et sa procédure, sans
+  la finalité (prévention de troubles graves à l'ordre public liés aux
+  conditions d'exploitation). Le résumé laissait croire la fermeture
+  automatique. La relecture et le cas de test ne l'ont pas détecté.
+- Action proposée : pour toute mesure de police administrative, reprendre les
+  conditions de fond avant la procédure, et en faire un attendu de test.
+- Statut : intégré (v1.1.0)
+
 ### 2026-07-01 — Levée des deux derniers restes (L. 132-4, conservation vidéo)
 - Type : lacune (résolue)
 - Branche : continuum-partenariats + videoprotection (+ socle)

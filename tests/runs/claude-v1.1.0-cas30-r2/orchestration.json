@@ -1,0 +1,12 @@
+{
+  "cases": {
+    "30-protoxyde-vente-mineur": {
+      "responder_agent": "a01eb8b6a7127e476",
+      "judge_agent": "a82851a9db7a1c8a6"
+    }
+  },
+  "observations": [
+    "Rejeu du seul cas 30 après correction de la condition de CSI L. 333-4, avec un attendu ajouté.",
+    "Isolation par consigne, non contrôlée techniquement."
+  ]
+}
