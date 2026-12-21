@@ -35,3 +35,8 @@ worktree.
   d'office, ses cas ne sont joués que sur `--case-id`.
 - Phase 6 faite : 9 répondants et 9 juges Opus, 9 RÉUSSITE sur 9. Écart : 4
   agents simultanés pendant un court intervalle (limite prévue : 3).
+- Phase 7 : défaut trouvé après la mesure, la suite figée écrite en CRLF sous
+  Windows perdait son empreinte après clonage. Outil corrigé (LF), run conservé
+  octet pour octet (`.gitattributes`), vérifié sur un clone neuf. Contenu mesuré
+  (`SKILL.md`, `references/`, `objets/`) inchangé depuis le commit `a528f68`.
+
