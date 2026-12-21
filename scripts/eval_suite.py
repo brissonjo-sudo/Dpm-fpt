@@ -93,8 +93,11 @@ def prepare_run(
         if case["id"] in (requested_ids or core_ids)
     ]
     frozen_suite = run_dir / "suite.json"
+    # Fins de ligne fixes : l'empreinte porte sur les octets et Git normalise en LF.
     frozen_suite.write_text(
-        json.dumps(cases, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        json.dumps(cases, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+        newline="\n",
     )
     bareme_path = bareme_path.resolve()
     if not bareme_path.is_file():

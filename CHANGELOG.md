@@ -32,6 +32,9 @@ Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 - `tests/cas-extension.json` (cas 29 et 30), hors suite figée et hors seuil de
   release.
 
+- **Outil d'évaluation** : la suite figée d'un run est désormais écrite en fins
+  de ligne LF. Sous Windows, son empreinte ne survivait pas à un clonage.
+
 ### Validé : partiel ciblé, non comparable aux campagnes complètes
 
 - `tests/runs/claude-v1.1.0-partiel/` (commit `a528f68`) : **9 RÉUSSITE / 9**,
