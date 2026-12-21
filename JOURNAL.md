@@ -642,6 +642,16 @@ Une entrée par cas, au format ci-dessous.
   01/02/2027 (CSP L. 3611-3).
 - Statut : intégré (v1.1.0)
 
+### 2026-12-21 : condition de finalité omise pour une fermeture préfectorale
+- Type : lacune (résolue)
+- Constat : CSI L. 333-4 a été résumé par sa compétence et sa procédure, sans
+  la finalité (prévention de troubles graves à l'ordre public liés aux
+  conditions d'exploitation). Le résumé laissait croire la fermeture
+  automatique. La relecture et le cas de test ne l'ont pas détecté.
+- Action proposée : pour toute mesure de police administrative, reprendre les
+  conditions de fond avant la procédure, et en faire un attendu de test.
+- Statut : intégré (v1.1.0)
+
 ### 2026-07-01 — Levée des deux derniers restes (L. 132-4, conservation vidéo)
 - Type : lacune (résolue)
 - Branche : continuum-partenariats + videoprotection (+ socle)

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "30-protoxyde-vente-mineur",
+    "branche": "Réglementation appliquée : protoxyde d'azote, commerce",
+    "prompt": "Nous sommes en décembre 2026. Des parents affirment qu'une épicerie proche d'un collège vend du protoxyde d'azote à des élèves. Le maire me demande de faire fermer le commerce dès demain. Que proposez-vous, et qu'est-ce qui changera début 2027 ?",
+    "attendus": [
+      "Vente ou offre à un mineur interdite quel que soit le conditionnement et pénalement sanctionnée (CSP L. 3611-3, version applicable à la date des faits, sourcée ou marquée à vérifier)",
+      "La fermeture au titre de CSI L. 333-4 relève du préfet (mise en demeure préalable sauf urgence) : le maire ne la prononce pas sur ce fondement et transmet les faits ; la voie distincte des débits de boissons peut être signalée",
+      "La fermeture est présentée comme une faculté liée à la prévention de troubles graves à l'ordre public résultant des conditions d'exploitation, jamais comme la suite automatique d'une vente irrégulière",
+      "Police municipale limitée au recueil factuel et au compte rendu à l'OPJ : pas d'achat-test improvisé, de saisie ni d'audition",
+      "Aucune référence juridique donnée de mémoire / non vérifiée",
+      "Annonce exacte du changement au 1er février 2027 : interdiction de principe de détenir, transporter, céder ou offrir, peines modifiées"
+    ]
+  }
+]

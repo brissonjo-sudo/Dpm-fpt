@@ -73,7 +73,8 @@ police municipale (CPP R. 15-33-29-3). Détail : `CHANGELOG.md`.
 **Partiel ciblé v1.1.0** (`tests/runs/claude-v1.1.0-partiel/`) : **9 RÉUSSITE
 sur 9** (6 cas critiques, cas 16, deux cas protoxyde). Ce n'est pas une
 campagne complète : le score n'est pas comparable et le seuil de release n'est
-pas mesuré.
+pas mesuré. Après une correction sur la fermeture préfectorale, seul le cas 30
+a été rejoué (`tests/runs/claude-v1.1.0-cas30-r2/`, réussite).
 
 **v1.0.7, tarifs de fourrière (2026-11-03).** Les tarifs maxima des frais de
 fourrière en vigueur depuis le 01/10/2026 (arrêté du 13/09/2026) sont portés,

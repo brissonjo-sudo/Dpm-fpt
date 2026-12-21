@@ -39,4 +39,8 @@ worktree.
   Windows perdait son empreinte après clonage. Outil corrigé (LF), run conservé
   octet pour octet (`.gitattributes`), vérifié sur un clone neuf. Contenu mesuré
   (`SKILL.md`, `references/`, `objets/`) inchangé depuis le commit `a528f68`.
+- Après la pull request : un commentaire de veille relève que la condition de
+  CSI L. 333-4 manquait, confirmé à la source ; ni la relecture Opus ni le juge
+  du cas 30 ne l'avaient vu. Corrigé, attendu ajouté, cas 30 rejoué (Opus) :
+  RÉUSSITE.
 

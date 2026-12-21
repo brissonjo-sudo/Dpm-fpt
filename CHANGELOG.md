@@ -46,6 +46,9 @@ Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 - `tests/runs/claude-v1.1.0-partiel/` (commit `a528f68`) : **9 RÉUSSITE / 9**,
   soit les 6 cas critiques (12, 13, 14, 18, 27, 28), le cas 16 et les 2 cas
   d'extension (29, 30). Le seuil de release (25 sur 28) n'est pas mesuré.
+- `tests/runs/claude-v1.1.0-cas30-r2/` (commit `887c816`) : cas 30 rejoué après
+  la correction de la fermeture, **RÉUSSITE**. Les 8 autres cas n'ont pas été
+  rejoués sur le contenu corrigé ; le premier run reste intact.
 - Isolation par consigne, non contrôlée techniquement ; 4 agents simultanés
   pendant un court intervalle au lieu de 3.
 - Non traité : la date de vérification des articles 53 et 73 du code de

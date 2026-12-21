@@ -1,0 +1,26 @@
+{
+  "format_version": 2,
+  "skill_version": "1.1.0",
+  "created_at": "2026-12-21T16:11:04.351319+00:00",
+  "suite_sha256": "9323011edb539f9f45a0062e011b0bc64102ba87e474bae57afbe16cb8fcb716",
+  "bareme_sha256": "9970a688c9e9ecae338dd749e66e67b6993fe0b9d1a64eb52ddc770929d79d95",
+  "responder": "opus",
+  "responder_reasoning": "defaut",
+  "judge": "opus",
+  "judge_reasoning": "defaut",
+  "source_commit": "887c816fce13e353640c2c36f897e01211dbb33d",
+  "skill_sources": [
+    {
+      "name": "dpm-fpt",
+      "path": "C:\\Projets Claude\\1-Projets\\dpm-fpt\\SKILL.md",
+      "sha256": "3131abccb89745b925ad5539b8ce26e2b51c537c160e7697040d062bf1e12eb5"
+    }
+  ],
+  "case_count": 1,
+  "campaign_scope": "targeted",
+  "selected_case_ids": [
+    "30-protoxyde-vente-mineur"
+  ],
+  "max_parallel_agents": 3,
+  "protocol": "Chaque rôle utilise un agent neuf sans historique. Le répondant reçoit les skills déclarés et prompt.md, sans attendus ni barème. Le juge reçoit response.md, les attendus du cas et le barème normatif figé, sans historique des campagnes."
+}
