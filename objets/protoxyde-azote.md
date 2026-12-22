@@ -179,7 +179,10 @@ périmètre et durée. Ne rien citer de mémoire → `recherche-juridique`.
 - [ ] **Garde-fou APJA** : ni rétention sans fondement, ni fouille hors cadre,
       ni saisie, ni audition ?
 - [ ] Bonbonnes non manipulées hors protocole, filière de collecte alertée ?
-- [ ] Commerce : préfet informé par le maire ?
+- [ ] Commerce : le maire informe-t-il le préfet des **deux conditions**
+      (vente en violation de CSP L. 3611-3 **et** risque de troubles graves à
+      l'ordre public lié aux conditions d'exploitation) ? Fermeture jamais
+      annoncée : faculté du préfet (§3.3).
 - [ ] Mineur : représentants légaux et orientation ?
 
 ---
