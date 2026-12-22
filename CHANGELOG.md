@@ -2,6 +2,19 @@
 
 Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [1.1.1], 2026-12-22, données publiques, candidate non publiée
+
+Précision d'usage (PATCH). Version non mesurée par une campagne.
+
+### Ajouté
+
+- **`SKILL.md` §5.3** : le contexte d'un diagnostic local (population, logement,
+  emploi) se lit par les outils `commune` et `statistique_locale` du serveur MCP
+  `donnees-publiques` lorsqu'ils sont disponibles, après tout STOP, avec source,
+  millésime et date. Les chiffres de délinquance relèvent du SSMSI, pas de ce
+  serveur. Garde-fou APJA, frontière `drh-fpt` et `description` inchangés.
+- Origine : ADR 0047 du plugin `collectivite-territoriale`.
+
 ## [1.1.0], 2026-12-21, protoxyde d'azote et correctif des dépôts sauvages
 
 ### Corrigé

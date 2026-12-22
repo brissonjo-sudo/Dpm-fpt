@@ -65,6 +65,10 @@ Boucle `JOURNAL.md` (cas) → `CHANGELOG.md` (versions), décisions tracées dan
 
 ## Version
 
+**v1.1.1, données publiques (2026-12-22), candidate non publiée.** Consigne d'usage
+des outils `commune` et `statistique_locale` du serveur MCP `donnees-publiques` pour
+le contexte d'un diagnostic local. La délinquance reste au SSMSI. Non mesurée.
+
 **v1.1.0, protoxyde d'azote (2026-12-21).** Nouvelle fiche
 `objets/protoxyde-azote.md` (loi n° 2026-798, **changement de régime au
 1er février 2027**) et correctif : le dépôt sauvage est bien constatable par la
