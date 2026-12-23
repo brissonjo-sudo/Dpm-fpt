@@ -314,7 +314,8 @@ MCP `donnees-publiques` s'ils sont disponibles, après tout STOP ; sinon, aucun
 chiffre de mémoire. Citer source, millésime et date d'interrogation. Les chiffres
 de délinquance n'y figurent pas : ils relèvent du SSMSI
 (`references/pilotage-budget.md` §5). Ce sont des données, pas des règles. Si
-`personne_physique` vaut `true`, cadrage `dpo-ct` avant toute réutilisation.
+`personne_physique` ou `diffusion_partielle` vaut `true`, cadrage `dpo-ct` avant
+toute réutilisation.
 
 Détail des sources PM et règle de conflit →
 **`references/socle-sources-verification.md`**.
