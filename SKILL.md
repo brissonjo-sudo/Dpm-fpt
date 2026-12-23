@@ -17,9 +17,10 @@ description: >-
   (registre, AIPD : dpo-ct), ni pour le droit étranger.
 ---
 
-# Skill : dpm-fpt (v1.1.0)
+# Skill : dpm-fpt (v1.1.1)
 
-> **Métadonnées** — version : **1.1.0** (2026-12-21 : nouvelle fiche
+> **Métadonnées** — version : **1.1.1** (2026-12-22 : usage
+> des données publiques, §5.3 ; non mesurée) · version **1.1.0** (2026-12-21 : nouvelle fiche
 > protoxyde d'azote, loi n° 2026-798, **changement de régime au 01/02/2027** ;
 > délit de CR L. 237-1 ; **correctif** : le dépôt sauvage est constatable par
 > la PM, CPP R. 15-33-29-3 ; veille du 2026-12-21 sans changement) · version **1.0.7** (tarifs maxima des frais de
@@ -306,6 +307,20 @@ code pénal**, les référés du CJA et les art. 803 et 15-3 CPP.
 
 **Appel à `recherche-juridique`** uniquement en cas de : réforme récente,
 décret d'application manquant, ou jurisprudence complexe (voir §5.5).
+
+**Données publiques** : pour le contexte d'un diagnostic local (population,
+logement, emploi), appeler les outils `commune` et `statistique_locale` du serveur
+MCP `donnees-publiques` s'ils sont disponibles, après tout STOP ; sinon, aucun
+chiffre de mémoire. N'envoyer que des paramètres de territoire ou de statistique,
+jamais un élément relatif à une personne ou à un dossier ; en cas de doute, cadrage
+`dpo-ct` avant l'appel. Ne cibler aucun individu et n'en rien déduire sur des
+personnes. Valeur recalculée, non authentifiée ou à confirmer, millésime inconnu,
+réponse partielle ou tronquée : ne pas la présenter comme un chiffre officiel ni
+comme un fondement juridique. Serveur en échec : aucun chiffre. Citer source,
+millésime et date d'interrogation. Les chiffres de délinquance n'y figurent pas :
+ils relèvent du SSMSI (`references/pilotage-budget.md` §5). Ce sont des données, pas
+des règles. Si `personne_physique` ou `diffusion_partielle` vaut `true`, cadrage
+`dpo-ct` avant toute réutilisation.
 
 Détail des sources PM et règle de conflit →
 **`references/socle-sources-verification.md`**.
