@@ -13,7 +13,9 @@ Précision d'usage (PATCH). Version non mesurée par une campagne.
   `donnees-publiques` lorsqu'ils sont disponibles, après tout STOP, avec source,
   millésime et date. Les chiffres de délinquance relèvent du SSMSI, pas de ce
   serveur. Cadrage `dpo-ct` si `personne_physique` ou `diffusion_partielle` vaut
-  `true`. Garde-fou APJA, frontière `drh-fpt` et `description` inchangés.
+  `true`. Avant l'appel, envoi limité au territoire et à la statistique, sans
+  donnée de personne ou de dossier ; aucun ciblage individuel. Une valeur douteuse
+  ne vaut ni chiffre officiel ni fondement juridique. Garde-fou APJA, frontière `drh-fpt` et `description` inchangés.
 - Origine : ADR 0047 du plugin `collectivite-territoriale`.
 
 ## [1.1.0], 2026-12-21, protoxyde d'azote et correctif des dépôts sauvages
