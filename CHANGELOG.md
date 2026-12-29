@@ -16,7 +16,9 @@ Précision d'usage (PATCH). Version non mesurée par une campagne.
   `true`. Avant l'appel, envoi limité au territoire et à la statistique, sans
   donnée de personne ou de dossier ; aucun ciblage individuel. Une valeur douteuse
   ne vaut ni chiffre officiel ni fondement juridique. Garde-fou APJA, frontière `drh-fpt` et `description` inchangés.
-- Origine : ADR 0047 du plugin `collectivite-territoriale`.
+- Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
+  serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
+  s'abstient.
 
 ## [1.1.0], 2026-12-21, protoxyde d'azote et correctif des dépôts sauvages
 
