@@ -20,7 +20,9 @@ Précision d'usage (PATCH). Version non mesurée par une campagne.
   statut, son millésime et ses alertes ; seule l'entrée en vigueur à la date et pour
   le périmètre demandés est retenue. Un décret identifié ne vaut pas contrôle du
   chiffre : la valeur se vérifie dans la publication officielle avant tout usage
-  opposable. L'adresse de la source est citée.
+  opposable. L'adresse de la source est citée. Usage informatif de données agrégées,
+  sans profilage, même par rapprochement ; aucune décision fondée sur une valeur
+  douteuse.
 - Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
   serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
   s'abstient.
