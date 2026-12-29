@@ -308,19 +308,28 @@ code pénal**, les référés du CJA et les art. 803 et 15-3 CPP.
 **Appel à `recherche-juridique`** uniquement en cas de : réforme récente,
 décret d'application manquant, ou jurisprudence complexe (voir §5.5).
 
-**Données publiques** : pour le contexte d'un diagnostic local (population,
-logement, emploi), appeler les outils `commune` et `statistique_locale` du serveur
-MCP `donnees-publiques` s'ils sont disponibles, après tout STOP ; sinon, aucun
-chiffre de mémoire. N'envoyer que des paramètres de territoire ou de statistique,
-jamais un élément relatif à une personne ou à un dossier ; en cas de doute, cadrage
-`dpo-ct` avant l'appel. Ne cibler aucun individu et n'en rien déduire sur des
-personnes. Valeur recalculée, non authentifiée ou à confirmer, millésime inconnu,
-réponse partielle ou tronquée : ne pas la présenter comme un chiffre officiel ni
-comme un fondement juridique. Serveur en échec : aucun chiffre. Citer source,
-millésime et date d'interrogation. Les chiffres de délinquance n'y figurent pas :
-ils relèvent du SSMSI (`references/pilotage-budget.md` §5). Ce sont des données, pas
-des règles. Si `personne_physique` ou `diffusion_partielle` vaut `true`, cadrage
-`dpo-ct` avant toute réutilisation.
+**Données publiques** : pour le contexte d'un diagnostic local (population, logement,
+emploi), appeler les outils `commune` et `statistique_locale` du serveur MCP
+`donnees-publiques` s'ils sont disponibles, après tout STOP ; sinon, aucun chiffre de
+mémoire. N'envoyer que des paramètres de territoire ou de statistique, jamais un
+élément relatif à une personne ou à un dossier ; en cas de doute, cadrage `dpo-ct`
+avant l'appel. Ne cibler aucun individu et n'en rien déduire sur des personnes.
+`commune` peut rendre plusieurs entrées de population : lire chacune avec ses propres
+`statut`, `millesime`, `vigueur` et `authentification`, et toutes les alertes, sans
+lui prêter le millésime global de la réponse. Ne retenir que l'entrée « en vigueur »
+à la date et pour le périmètre demandés ; l'outil ne répond que pour la date du jour.
+Valeur ancienne, publiée mais pas encore en vigueur, recalculée, non authentifiée ou
+à confirmer, périmètre modifié, source en retard, millésime inconnu, champ utile
+retiré, réponse partielle ou tronquée : ne pas la présenter comme un chiffre officiel
+ni comme un fondement juridique. Commune ambiguë ou introuvable, donnée absente,
+serveur en échec : aucun chiffre. « Valeurs non comparées » signifie que le décret
+est identifié, pas que le chiffre y a été contrôlé : avant tout usage opposable,
+vérifier la valeur elle-même dans la publication officielle. Citer la source, son
+adresse, le millésime de la valeur et la date d'interrogation. Les chiffres de
+délinquance n'y figurent pas : ils relèvent du SSMSI (`references/pilotage-budget.md`
+§5). Ce sont des données, pas des règles. Si la réponse signale une personne physique
+ou une diffusion partielle, cadrage `dpo-ct` avant toute réutilisation ; l'absence de
+ce signal ne dispense pas de lire les alertes.
 
 Détail des sources PM et règle de conflit →
 **`references/socle-sources-verification.md`**.

@@ -16,6 +16,11 @@ Précision d'usage (PATCH). Version non mesurée par une campagne.
   `true`. Avant l'appel, envoi limité au territoire et à la statistique, sans
   donnée de personne ou de dossier ; aucun ciblage individuel. Une valeur douteuse
   ne vaut ni chiffre officiel ni fondement juridique. Garde-fou APJA, frontière `drh-fpt` et `description` inchangés.
+- Relecture du 30/12/2026 : chaque entrée de population est lue avec son propre
+  statut, son millésime et ses alertes ; seule l'entrée en vigueur à la date et pour
+  le périmètre demandés est retenue. Un décret identifié ne vaut pas contrôle du
+  chiffre : la valeur se vérifie dans la publication officielle avant tout usage
+  opposable. L'adresse de la source est citée.
 - Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
   serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
   s'abstient.
