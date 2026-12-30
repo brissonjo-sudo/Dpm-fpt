@@ -23,7 +23,7 @@ Précision d'usage (PATCH). Version non mesurée par une campagne.
   opposable. L'adresse de la source est citée. Usage informatif de données agrégées,
   sans profilage, même par rapprochement ; aucune décision fondée sur une valeur
   douteuse.
-- `tests/cas-donnees-publiques.json` : neuf cas sur retours d'outil fictifs,
+- `tests/cas-donnees-publiques.json` : douze cas sur retours d'outil fictifs,
   écrits et non joués, hors de la suite figée et de son seuil.
 - Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
   serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
