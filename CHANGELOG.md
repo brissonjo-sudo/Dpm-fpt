@@ -2,6 +2,33 @@
 
 Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [1.1.1], 2026-12-22, données publiques, candidate non publiée
+
+Précision d'usage (PATCH). Version non mesurée par une campagne.
+
+### Ajouté
+
+- **`SKILL.md` §5.3** : le contexte d'un diagnostic local (population, logement,
+  emploi) se lit par les outils `commune` et `statistique_locale` du serveur MCP
+  `donnees-publiques` lorsqu'ils sont disponibles, après tout STOP, avec source,
+  millésime et date. Les chiffres de délinquance relèvent du SSMSI, pas de ce
+  serveur. Cadrage `dpo-ct` si `personne_physique` ou `diffusion_partielle` vaut
+  `true`. Avant l'appel, envoi limité au territoire et à la statistique, sans
+  donnée de personne ou de dossier ; aucun ciblage individuel. Une valeur douteuse
+  ne vaut ni chiffre officiel ni fondement juridique. Garde-fou APJA, frontière `drh-fpt` et `description` inchangés.
+- Relecture du 30/12/2026 : chaque entrée de population est lue avec son propre
+  statut, son millésime et ses alertes ; seule l'entrée en vigueur à la date et pour
+  le périmètre demandés est retenue. Un décret identifié ne vaut pas contrôle du
+  chiffre : la valeur se vérifie dans la publication officielle avant tout usage
+  opposable. L'adresse de la source est citée. Usage informatif de données agrégées,
+  sans profilage, même par rapprochement ; aucune décision fondée sur une valeur
+  douteuse.
+- `tests/cas-donnees-publiques.json` : douze cas sur retours d'outil fictifs,
+  écrits et non joués, hors de la suite figée et de son seuil.
+- Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
+  serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
+  s'abstient.
+
 ## [1.1.0], 2026-12-21, protoxyde d'azote et correctif des dépôts sauvages
 
 ### Corrigé
